@@ -1,5 +1,5 @@
 # EX No.5.2.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
-## DATE:
+## DATE:01/12/2026
 
 ## AIM: 
 To create orthographic view of given 3D model
@@ -36,6 +36,7 @@ Switch to drawing mode from design mode
 ![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
 
 ## OUTPUT
+<img width="840" height="598" alt="Screenshot 2026-12-01 at 9 47 43 PM" src="https://github.com/user-attachments/assets/b65e720a-20fa-4a1a-9442-4e443e40e75f" />
 
 
 ## RESULT:
